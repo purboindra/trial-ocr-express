@@ -1,0 +1,9 @@
+<form action="/upload" method="POST" enctype="multipart/form-data">
+  <input type="file" name="invoice" required />
+  <button type="submit">Upload</button>
+</form>
+
+<% if (data) { %>
+  <h2>AI Extracted Result:</h2>
+  <pre><%= JSON.stringify(data, null, 2) %></pre>
+<% } %>
